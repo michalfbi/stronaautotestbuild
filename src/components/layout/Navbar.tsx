@@ -28,17 +28,12 @@ export function Navbar() {
 
   return (
     <header
-      className={cn(
-        "fixed top-0 inset-x-0 z-50 transition-all duration-300",
-        scrolled
-          ? "bg-background/80 backdrop-blur-xl border-b border-border/60 shadow-elegant"
-          : "bg-transparent",
-      )}
+      className={cn("site-header fixed top-0 inset-x-0 z-50", scrolled && "is-scrolled")}
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div className="relative mx-auto max-w-[85rem] px-5 sm:px-8 lg:px-10 h-16 flex items-center justify-between gap-4">
         <Link to="/" className="flex items-center gap-2 group shrink-0">
-          <span className="font-display text-lg font-semibold tracking-tight">
-            Auto<span className="text-gradient-primary">test</span>
+          <span className="font-logo text-lg font-semibold tracking-tight">
+            Auto<span className="text-logo-gradient">test</span>
           </span>
         </Link>
 
@@ -48,7 +43,7 @@ export function Navbar() {
               key={l.to}
               to={l.to}
               activeOptions={{ exact: l.exact ?? false }}
-              className="px-3 py-2 rounded-md text-sm text-muted-foreground hover:text-foreground transition-colors data-[status=active]:text-foreground data-[status=active]:bg-accent/40"
+              className="nav-link px-3 py-2 text-sm font-medium text-muted-foreground hover:text-foreground data-[status=active]:text-foreground"
             >
               {l.label}
             </Link>
@@ -58,11 +53,11 @@ export function Navbar() {
         <div className="hidden md:flex items-center gap-2">
           <a
             href="tel:+48690976790"
-            className="hidden xl:inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground"
+            className="hidden xl:inline-flex items-center gap-2 px-2 text-sm font-semibold text-foreground hover:text-primary"
           >
             <Phone className="h-4 w-4" /> +48 690 976 790
           </a>
-          <Button asChild size="sm" className="bg-gradient-primary text-primary-foreground hover:opacity-90 shadow-glow">
+          <Button asChild size="sm" className="h-10 px-4 text-sm bg-gradient-primary text-primary-foreground shadow-glow">
             <Link to="/kontakt">Umów konsultację</Link>
           </Button>
         </div>
@@ -71,7 +66,7 @@ export function Navbar() {
           <Button
             asChild
             size="sm"
-            className="h-9 px-3 bg-gradient-primary text-primary-foreground shadow-glow"
+            className="h-11 min-w-11 px-3 bg-gradient-primary text-primary-foreground shadow-glow"
           >
             <a href="tel:+48690976790" aria-label="Zadzwoń">
               <Phone className="h-4 w-4" />
@@ -94,7 +89,7 @@ export function Navbar() {
                   to={l.to}
                   onClick={() => setOpen(false)}
                   activeOptions={{ exact: l.exact ?? false }}
-                  className="px-3 py-3 rounded-md text-base text-muted-foreground hover:text-foreground hover:bg-accent/40 transition-colors data-[status=active]:text-foreground data-[status=active]:bg-accent/60"
+                  className="px-3 py-3 rounded-md text-base font-medium text-muted-foreground hover:text-foreground hover:bg-accent/40 data-[status=active]:text-foreground data-[status=active]:bg-accent/60 data-[status=active]:shadow-[inset_3px_0_0_var(--signal)]"
                 >
                   {l.label}
                 </Link>
