@@ -100,6 +100,9 @@ const LOCAL_BUSINESS = {
   priceRange: "od 99 zł",
 };
 
+const MOTION_READY_SCRIPT =
+  "requestAnimationFrame(function(){document.documentElement.classList.add('at-motion')})";
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     meta: [
@@ -118,6 +121,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         type: "application/ld+json",
         children: JSON.stringify(LOCAL_BUSINESS),
       },
+      {
+        // Animacje wejścia włączamy dopiero, gdy przeglądarka faktycznie rysuje klatki.
+        // W ukrytej karcie albo podglądzie bez klatek treść jest po prostu widoczna od razu.
+        children: MOTION_READY_SCRIPT,
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -135,7 +143,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="pl" className="dark">
+    <html lang="pl" className="dark" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

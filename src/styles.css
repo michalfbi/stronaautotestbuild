@@ -667,21 +667,23 @@
     }
   }
 
-  /* ---------- Wejście góry strony: jedna sekwencja ---------- */
-  .enter {
+  /* ---------- Wejście góry strony: jedna sekwencja ----------
+     Klasę .at-motion dodaje krótki skrypt w <head>, gdy przeglądarka rysuje klatki.
+     Bez niej (brak skryptu, ukryta karta) elementy są od razu widoczne, bez animacji. */
+  .at-motion .enter {
     animation: at-enter 0.5s var(--ease-out) both;
     animation-delay: var(--d, 0ms);
   }
-  .enter-rise {
+  .at-motion .enter-rise {
     animation: at-rise 0.55s var(--ease-out) both;
     animation-delay: var(--d, 0ms);
   }
-  .enter-side {
+  .at-motion .enter-side {
     animation: at-side 0.55s var(--ease-out) both;
     animation-delay: var(--d, 0ms);
   }
   /* Efekt popisowy: plakietka „przybijana” jak pieczątka */
-  .enter-stamp {
+  .at-motion .enter-stamp {
     animation: at-stamp 0.42s cubic-bezier(0.3, 1.25, 0.5, 1) both;
     animation-delay: var(--d, 0ms);
   }
@@ -716,13 +718,13 @@
       transition-duration: 0.45s;
       transition-delay: 0ms;
     }
-    .enter,
-    .enter-rise,
-    .enter-side {
+    .at-motion .enter,
+    .at-motion .enter-rise,
+    .at-motion .enter-side {
       animation-duration: 0.38s;
       animation-delay: calc(var(--d, 0ms) * 0.6);
     }
-    .enter-stamp {
+    .at-motion .enter-stamp {
       animation-name: at-stamp-lite;
       animation-duration: 0.32s;
       animation-delay: calc(var(--d, 0ms) * 0.6);
@@ -830,10 +832,10 @@ main .font-display:not(h1, h2, h3, h4) {
   html {
     scroll-behavior: auto;
   }
-  .enter,
-  .enter-rise,
-  .enter-side,
-  .enter-stamp {
+  .at-motion .enter,
+  .at-motion .enter-rise,
+  .at-motion .enter-side,
+  .at-motion .enter-stamp {
     animation: none;
   }
   [data-reveal][data-reveal-state] {
