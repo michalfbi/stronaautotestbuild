@@ -79,9 +79,7 @@ export function GoogleReviews() {
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      <div className="absolute -inset-2 sm:-inset-8 pointer-events-none bg-gradient-primary opacity-15 blur-3xl rounded-full" />
-
-      <div className="relative rounded-2xl border border-border bg-card/70 backdrop-blur p-6 sm:p-7 shadow-elegant">
+      <div className="theme-paper relative rounded-md border border-border bg-card p-6 sm:p-7 shadow-[0_30px_60px_-30px_oklch(0_0_0/80%)]">
         {/* Header: Google logo + overall rating */}
         <div className="flex items-center justify-between gap-4 pb-5 border-b border-border/60">
           <div className="flex items-center gap-3">
@@ -95,7 +93,7 @@ export function GoogleReviews() {
           </div>
           <div className="text-right">
             <div className="flex items-center gap-1.5 justify-end">
-              <span className="font-display text-2xl font-bold">
+              <span className="font-display text-4xl font-extrabold leading-none">
                 {AVG.toFixed(1)}
               </span>
               <Stars value={AVG} size={16} />
@@ -140,7 +138,7 @@ export function GoogleReviews() {
               </div>
             </div>
 
-            <p className="mt-4 text-[15px] leading-relaxed text-foreground/90 line-clamp-6 whitespace-pre-line">
+            <p className="mt-4 text-base leading-relaxed text-foreground line-clamp-6 whitespace-pre-line">
               &ldquo;{r.text}&rdquo;
             </p>
 
@@ -149,7 +147,7 @@ export function GoogleReviews() {
                 href={r.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2 inline-block text-xs text-primary hover:underline"
+                className="mt-3 inline-block text-sm font-semibold text-primary underline underline-offset-4 decoration-[var(--signal)] decoration-2 hover:decoration-current"
               >
                 Czytaj całą opinię w Google
               </a>
@@ -165,10 +163,10 @@ export function GoogleReviews() {
                 key={idx}
                 onClick={() => setI(idx)}
                 aria-label={`Opinia ${idx + 1}`}
-                className={`h-1.5 rounded-full transition-all ${
+                className={`h-2 rounded-full ${
                   idx === i
-                    ? "w-6 bg-primary"
-                    : "w-1.5 bg-border hover:bg-muted-foreground/50"
+                    ? "w-7 bg-primary"
+                    : "w-2 bg-muted-foreground/40 hover:bg-muted-foreground/70"
                 }`}
               />
             ))}
@@ -178,14 +176,14 @@ export function GoogleReviews() {
             <button
               onClick={prev}
               aria-label="Poprzednia opinia"
-              className="h-8 w-8 rounded-full border border-border hover:border-primary/50 hover:text-primary grid place-items-center transition-colors"
+              className="at-btn h-10 w-10 rounded-full border border-input hover:bg-accent grid place-items-center"
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
             <button
               onClick={next}
               aria-label="Następna opinia"
-              className="h-8 w-8 rounded-full border border-border hover:border-primary/50 hover:text-primary grid place-items-center transition-colors"
+              className="at-btn h-10 w-10 rounded-full border border-input hover:bg-accent grid place-items-center"
             >
               <ChevronRight className="h-4 w-4" />
             </button>
@@ -345,8 +343,7 @@ function ReviewsFallback({
 }) {
   return (
     <div className="relative">
-      <div className="absolute -inset-2 sm:-inset-8 pointer-events-none bg-gradient-primary opacity-15 blur-3xl rounded-full" />
-      <div className="relative rounded-2xl border border-border bg-card/70 backdrop-blur p-6 sm:p-7 shadow-elegant">
+      <div className="theme-paper relative rounded-md border border-border bg-card p-6 sm:p-7 shadow-[0_30px_60px_-30px_oklch(0_0_0/80%)]">
         <div className="flex items-center gap-3">
           <GoogleG />
           <div>
