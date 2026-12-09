@@ -19,13 +19,13 @@ export const Route = createFileRoute("/o-nas")({
       {
         name: "description",
         content:
-          "Poznaj Autotest: niezależny zespół rzeczoznawców i diagnostów. Ponad 1200 sprawdzonych aut, 5,0 w opiniach Google. Działamy w całej Polsce, bez powiązań z komisami.",
+          "Poznaj Autotest: niezależny zespół rzeczoznawców i diagnostów. Ponad 1000 zrealizowanych zleceń, 5,0 w opiniach Google. Działamy w całej Polsce, bez powiązań z komisami.",
       },
       { property: "og:title", content: "O nas — Autotest" },
       {
         property: "og:description",
         content:
-          "Niezależny zespół rzeczoznawców i diagnostów. 1200+ sprawdzonych aut, ocena 5,0 w Google.",
+          "Niezależny zespół rzeczoznawców i diagnostów. 1000+ zrealizowanych zleceń, ocena 5,0 w Google.",
       },
       { property: "og:url", content: "https://autotest-ap.com/o-nas" },
     ],
@@ -67,9 +67,9 @@ const VALUES = [
 const TIMELINE = [
   { year: "2018", text: "Pierwsze inspekcje przedzakupowe dla znajomych i rodziny — z prostym raportem w PDF." },
   { year: "2020", text: "Własny sprzęt diagnostyczny i mobilny serwis: dojeżdżamy do auta w dowolne miejsce w Polsce." },
-  { year: "2022", text: "Rozszerzenie oferty o pomoc w zakupie „od A do Z”, negocjacje i przygotowanie aut do sprzedaży." },
+  { year: "2022", text: "Rozszerzenie oferty o pomoc w zakupie „od A do Z”, negocjacje i wyszukiwanie aut pod wymagania klienta." },
   { year: "2024", text: "Obsługa firm i flot: przeglądy poleasingowe, wyceny i cykliczne kontrole stanu pojazdów." },
-  { year: "2026", text: "Tysiące zrealizowanych zleceń i ocena 5,0 w opiniach Google." },
+  { year: "2026", text: "Ponad 1000 zrealizowanych zleceń i ocena 5,0 w opiniach Google." },
 ];
 
 function AboutPage() {

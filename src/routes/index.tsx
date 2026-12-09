@@ -4,7 +4,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import {
   ArrowRight, CheckCircle2, Shield, Search, FileText, Gauge,
-  MapPin, Fingerprint, Phone, Activity, Zap, Car, Cpu, AlertTriangle,
+  MapPin, Fingerprint, Phone, Activity, Zap, Car, Cpu, AlertTriangle, ClipboardList, BadgePercent,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -121,6 +121,10 @@ function Home() {
                 <p className="mt-4 text-sm text-muted-foreground">
                   Analiza bezpłatna. Odpowiadamy w 24h. Nie musisz nic decydować od razu.
                 </p>
+                <p className="mt-2 text-sm font-semibold">
+                  Nie masz jeszcze auta?{" "}
+                  <Link to="/wyszukanie-auta" className="text-primary underline underline-offset-4">Znajdziemy je za Ciebie</Link>
+                </p>
                 <div className="mt-2">
                   <ConsentNote />
                 </div>
@@ -152,7 +156,7 @@ function Home() {
               </span>
               <h2 className="mt-5 text-[clamp(2.9rem,12.5vw,3.75rem)] sm:text-7xl lg:text-[5.5rem] leading-[0.92]">
                 Najpierw poznaj historię pojazdu.<br />
-                <span className="tag-inverse">Zamów raport VIN — już od 99 zł.</span>
+                <span className="tag-inverse">Raport VIN za 99 zł.</span>
               </h2>
               <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
                 Zanim zdecydujesz się na kosztowną inspekcję, sprawdź historię auta po numerze VIN:
@@ -168,7 +172,7 @@ function Home() {
             <div className="lg:col-span-5 flex flex-col items-start lg:items-end gap-7" data-reveal style={revealDelay(120)}>
               <div className="lg:text-right">
                 <p className="text-base font-semibold">Cena raportu</p>
-                <p className="price-figure mt-3">100 zł</p>
+                <p className="price-figure mt-3">99 zł</p>
               </div>
               <Button asChild size="lg" className="h-14 px-8 bg-gradient-primary text-primary-foreground shadow-glow">
                 <Link to="/raport-vin">Zamów raport VIN <ArrowRight className="ml-2 h-4 w-4" /></Link>
@@ -205,8 +209,45 @@ function Home() {
         </div>
       </section>
 
-      {/* CO SPRAWDZAMY */}
+      {/* WYSZUKANIE AUTA */}
       <section className="theme-paper py-20 sm:py-28">
+        <div className="mx-auto max-w-[85rem] px-5 sm:px-8 lg:px-10">
+          <div className="grid lg:grid-cols-12 gap-x-10 gap-y-12 items-start">
+            <div className="lg:col-span-5 lg:sticky lg:top-28" data-reveal>
+              <p className="eyebrow">Nie masz jeszcze auta?</p>
+              <h2 className="mt-4 text-[3.4rem] sm:text-7xl lg:text-[5.5rem] leading-[0.9]">
+                Znajdziemy auto za Ciebie
+              </h2>
+              <p className="mt-6 text-lg leading-relaxed text-muted-foreground max-w-md">
+                Nie musisz przeglądać setek ogłoszeń i jeździć po całej Polsce na oględziny.
+                Podaj budżet i wymagania, a my bierzemy na siebie szukanie i sprawdzanie.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Button asChild className="h-13 px-7 text-base bg-gradient-primary text-primary-foreground shadow-glow">
+                  <Link to="/wyszukanie-auta">Jak szukamy auta <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                </Button>
+              </div>
+            </div>
+            <div className="lg:col-span-7" data-reveal style={revealDelay(100)}>
+              {[
+                { icon: ClipboardList, t: "Budżet i wymagania", d: "Model, rocznik, przebieg, wyposażenie i kwota, jaką chcesz wydać" },
+                { icon: Search, t: "Przeszukanie rynku", d: "Przeglądamy ogłoszenia w całej Polsce i odrzucamy ryzykowne oferty" },
+                { icon: Shield, t: "Sprawdzenie aut", d: "Historia VIN, dokumenty i inspekcja wybranych aut na miejscu" },
+                { icon: BadgePercent, t: "Negocjacja ceny", d: "Realna wycena i twarde argumenty, żebyś kupił taniej" },
+              ].map((f, i) => (
+                <div key={f.t} className="protocol-row grid grid-cols-[auto_1fr] sm:grid-cols-[auto_minmax(0,14.5rem)_1fr] items-center gap-x-5 gap-y-0.5 py-5">
+                  <span className="protocol-icon row-span-2 sm:row-span-1 font-semibold">{i + 1}</span>
+                  <h3 className="font-semibold text-lg">{f.t}</h3>
+                  <p className="col-start-2 sm:col-start-3 text-[15px] text-muted-foreground">{f.d}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CO SPRAWDZAMY */}
+      <section className="py-20 sm:py-28">
         <div className="mx-auto max-w-[85rem] px-5 sm:px-8 lg:px-10">
           <div className="grid lg:grid-cols-12 gap-x-10 gap-y-12 items-start">
             <div className="lg:col-span-5 lg:sticky lg:top-28" data-reveal>
@@ -287,7 +328,7 @@ function Home() {
                   Znalazłeś auto? <span className="tag-inverse">Sprawdź je z nami.</span>
                 </h2>
                 <p className="mt-7 text-lg leading-relaxed text-muted-foreground max-w-xl">
-                  Analiza ogłoszenia jest bezpłatna. Zaoszczędź dziesiątki tysięcy dzięki jednej rozmowie z ekspertem.
+                  Analiza ogłoszenia jest bezpłatna. Nie masz jeszcze auta? Znajdziemy je za Ciebie. Jedna rozmowa z ekspertem może uchronić Cię przed drogą pomyłką.
                 </p>
               </div>
               <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">

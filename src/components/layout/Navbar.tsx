@@ -10,7 +10,7 @@ const NAV_LINKS: { to: string; label: string; exact?: boolean }[] = [
   { to: "/uslugi", label: "Usługi" },
   { to: "/cennik", label: "Cennik" },
   { to: "/pomoc-w-zakupie", label: "Pomoc w zakupie" },
-  { to: "/przygotowanie-do-sprzedazy", label: "Sprzedaż" },
+  { to: "/wyszukanie-auta", label: "Wyszukanie auta" },
 { to: "/o-nas", label: "O nas" },
   { to: "/kontakt", label: "Kontakt" },
 ];

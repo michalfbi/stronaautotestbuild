@@ -1,14 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Car, Search, DollarSign, Shield, TrendingUp, FileCheck } from "lucide-react";
+import { ArrowRight, Car, Search, DollarSign, Shield, FileCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/uslugi")({
   head: () => ({
     meta: [
-      { title: "Usługi — Autotest | Weryfikacja, zakup i sprzedaż aut" },
-      { name: "description", content: "Pełen katalog usług Autotest: pomoc w zakupie auta, inspekcja mobilna, negocjacje ceny, raport VIN, przygotowanie do sprzedaży, ubezpieczenia. Ceny od 300 zł." },
+      { title: "Usługi — Autotest | Pomoc w zakupie auta" },
+      { name: "description", content: "Pełen katalog usług Autotest: wyszukanie auta, inspekcja mobilna, negocjacje ceny, raport VIN i kompleksowa pomoc w zakupie auta. Cała Polska." },
       { property: "og:title", content: "Usługi Autotest — pełen katalog" },
-      { property: "og:description", content: "Katalog usług: inspekcja mobilna, pomoc w zakupie, raport VIN, przygotowanie do sprzedaży." },
+      { property: "og:description", content: "Katalog usług: wyszukanie auta, inspekcja mobilna, raport VIN i pomoc w zakupie." },
       { property: "og:url", content: "https://autotest-ap.com/uslugi" },
     ],
     links: [{ rel: "canonical", href: "https://autotest-ap.com/uslugi" }],
@@ -28,21 +28,15 @@ type Category = { title: string; desc: string; services: Service[] };
 
 const CATEGORIES: Category[] = [
   {
-    title: "Weryfikacja i zakup",
+    title: "Pomoc w zakupie auta",
     desc: "Wybierasz model — my dbamy, byś nie przepłacił i nie kupił wady ukrytej.",
     services: [
-      { icon: Car, t: "Kompleksowa pomoc w zakupie", d: "Od wyszukania idealnego egzemplarza, przez rygorystyczną weryfikację, po finalizację transakcji.", price: "od 799 zł", link: "/pomoc-w-zakupie", featured: true },
-      { icon: Search, t: "Inspekcja mobilna pojazdu", d: "Sprawdzenie auta w dowolnym miejscu w Polsce. Diagnostyka komputerowa, pomiar lakieru, test drogowy.", price: "od 300 zł" },
+      { icon: Car, t: "Kompleksowa pomoc w zakupie", d: "Od wyszukania idealnego egzemplarza, przez rygorystyczną weryfikację, po finalizację transakcji.", price: "od 500 zł", link: "/pomoc-w-zakupie", featured: true },
+      { icon: Search, t: "Wyszukanie auta dla klienta", d: "Podajesz budżet i wymagania, a my przeszukujemy rynek, odrzucamy ryzykowne oferty i sprawdzamy wybrane auta.", price: "od 399 zł", link: "/wyszukanie-auta", featured: true },
+      { icon: Shield, t: "Inspekcja mobilna pojazdu", d: "Sprawdzenie auta w dowolnym miejscu w Polsce. Diagnostyka komputerowa, pomiar lakieru, test drogowy.", price: "od 300 zł" },
       { icon: DollarSign, t: "Wycena i twarde negocjacje", d: "Znalazłeś auto? Ocenimy jego realną wartość i profesjonalnie zbijemy cenę.", price: "od 199 zł" },
       { icon: FileCheck, t: "Raport VIN i analiza ogłoszenia", d: "Kompletna historia pojazdu, szkody, przebieg. Weryfikacja rzetelności oferty przed dojazdem.", price: "od 99 zł", link: "/raport-vin" },
-    ],
-  },
-  {
-    title: "Sprzedaż i przygotowanie",
-    desc: "Sprzedasz szybciej i drożej. Zajmiemy się wszystkim.",
-    services: [
-      { icon: TrendingUp, t: "Przygotowanie do sprzedaży", d: "Diagnostyka, korekta lakieru, profesjonalne zdjęcia, ogłoszenie i wsparcie w negocjacjach.", price: "od 300 zł", link: "/przygotowanie-do-sprzedazy", featured: true },
-      { icon: Shield, t: "Reprezentacja przy oględzinach", d: "Nasz ekspert reprezentuje Cię przy spotkaniu z kupującym.", price: "od 250 zł" },
+      { icon: Car, t: "Reprezentacja przy transakcji", d: "Jedziemy z Tobą po auto, sprawdzamy umowę i dokumenty, pilnujemy bezpiecznej finalizacji.", price: "od 250 zł" },
     ],
   },
 ];
@@ -56,7 +50,7 @@ function ServicesPage() {
             Katalog usług
           </span>
           <h1 className="mt-6 font-display text-3xl sm:text-5xl font-bold">
-            Wszystko, czego potrzebujesz przy <span className="text-gradient-primary">zakupie i sprzedaży auta</span>
+            Wszystko, czego potrzebujesz przy <span className="text-gradient-primary">zakupie auta</span>
           </h1>
           <p className="mt-6 text-lg text-muted-foreground max-w-2xl mx-auto">
             Nie musisz wiedzieć, na co zwrócić uwagę. Wybierz usługę — resztą zajmiemy się my.

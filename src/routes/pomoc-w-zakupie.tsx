@@ -7,7 +7,7 @@ export const Route = createFileRoute("/pomoc-w-zakupie")({
   head: () => ({
     meta: [
       { title: "Pomoc w zakupie auta — Autotest | Ekspert prowadzi Cię za rękę" },
-      { name: "description", content: "Kompleksowa pomoc w zakupie samochodu: wyszukanie, weryfikacja, negocjacje ceny, transport i rejestracja. Pakiety od 799 zł. Cała Polska." },
+      { name: "description", content: "Kompleksowa pomoc w zakupie samochodu: wyszukanie, weryfikacja, negocjacje ceny, transport i rejestracja. Pakiety od 500 zł. Cała Polska." },
       { property: "og:title", content: "Pomoc w zakupie auta — Autotest" },
       { property: "og:description", content: "Ekspert prowadzi Cię przez cały proces zakupu — od wyszukania do rejestracji." },
       { property: "og:url", content: "https://autotest-ap.com/pomoc-w-zakupie" },
@@ -26,15 +26,15 @@ const STEPS = [
 ];
 
 const PACKAGES = [
-  { name: "Basic", price: "500 zł", desc: "Sprawdzenie jednego wybranego auta", features: ["Inspekcja mobilna w miejscu auta", "Diagnostyka komputerowa OBD-II", "Pomiar grubości lakieru", "Test drogowy i ocena podwozia", "Raport pisemny ze zdjęciami"] },
-  { name: "Standard", price: "650 zł", desc: "Pomoc w wyborze i negocjacjach", featured: true, features: ["Wszystko z pakietu Basic", "Wyszukanie do 3 egzemplarzy", "Analiza ogłoszeń i raport VIN", "Negocjacje ceny z właścicielem", "Obecność przy transakcji i umowa"] },
+  { name: "Basic", price: "od 500 zł", desc: "Sprawdzenie jednego wybranego auta", features: ["Inspekcja mobilna w miejscu auta", "Diagnostyka komputerowa OBD-II", "Pomiar grubości lakieru", "Test drogowy i ocena podwozia", "Raport pisemny ze zdjęciami"] },
+  { name: "Standard", price: "od 650 zł", desc: "Pomoc w wyborze i negocjacjach", featured: true, features: ["Wszystko z pakietu Basic", "Wyszukanie do 3 egzemplarzy", "Analiza ogłoszeń i raport VIN", "Negocjacje ceny z właścicielem", "Obecność przy transakcji i umowa"] },
 ];
 
 
 const FAQ = [
   { q: "Ile trwa cały proces?", a: "Od 1 do 5 dni zależnie od dostępności. O każdym etapie informujemy Cię na bieżąco." },
-  { q: "Jak wygląda pierwszy krok?", a: "Umawiasz bezpłatną konsultację, w której przeglądamy przesłane ogłoszenie i sprawdzamy telefonicznie dostępność auta.\u00a0\nMożemy również zająć się poszukiwaniem pojazdu na portalach ogłoszeniowych za ciebie" },
-  { q: "Czy jeździcie po całej Polsce?", a: "Tak. Dojeżdżamy do każdego miasta. Doliczamy do ceny pakietu koszty dojazdu." },
+  { q: "Jak wygląda pierwszy krok?", a: "Umawiasz bezpłatną konsultację, w której przeglądamy przesłane ogłoszenie i sprawdzamy telefonicznie dostępność auta. Jeśli nie masz jeszcze konkretnego auta, możemy je znaleźć za Ciebie." },
+  { q: "Czy jeździcie po całej Polsce?", a: "Tak. Dojeżdżamy do każdego miasta. Koszt dojazdu liczymy indywidualnie, zależnie od odległości od Kielc. Dokładną kwotę podajemy zawsze przed wyjazdem." },
   { q: "Jak sprawdzacie pojazd przed zakupem?", a: "Weryfikujemy historię VIN, sprawdzamy przebieg i stany liczników, wykonujemy diagnostykę komputerową OBD oraz dokładne oględziny techniczne i wizualne, a także sprawdzamy dokumenty i stan prawny pojazdu." },
   
   { q: "Czy negocjujecie cenę w moim imieniu?", a: "Tak. Prowadzimy negocjacje cenowe z sprzedającym i dbamy o to, byś nie przepłacił. Statystycznie kupujemy pojazdy średnio 12% taniej niż cena wyjściowa." },
