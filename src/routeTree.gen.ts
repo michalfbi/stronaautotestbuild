@@ -19,6 +19,7 @@ import { Route as PomocWZakupieRouteImport } from './routes/pomoc-w-zakupie'
 import { Route as PrzygotowanieDoSprzedazyRouteImport } from './routes/przygotowanie-do-sprzedazy'
 import { Route as RaportVinRouteImport } from './routes/raport-vin'
 import { Route as UslugiRouteImport } from './routes/uslugi'
+import { Route as WyszukanieAutaRouteImport } from './routes/wyszukanie-auta'
 import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
 
 const IndexRoute = IndexRouteImport.update({
@@ -72,6 +73,11 @@ const UslugiRoute = UslugiRouteImport.update({
   path: '/uslugi',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WyszukanieAutaRoute = WyszukanieAutaRouteImport.update({
+  id: '/wyszukanie-auta',
+  path: '/wyszukanie-auta',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LovableEmailTransactionalPreviewRoute =
   LovableEmailTransactionalPreviewRouteImport.update({
     id: '/lovable/email/transactional/preview',
@@ -90,6 +96,7 @@ export interface FileRoutesByFullPath {
   '/przygotowanie-do-sprzedazy': typeof PrzygotowanieDoSprzedazyRoute
   '/raport-vin': typeof RaportVinRoute
   '/uslugi': typeof UslugiRoute
+  '/wyszukanie-auta': typeof WyszukanieAutaRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRoutesByTo {
@@ -103,6 +110,7 @@ export interface FileRoutesByTo {
   '/przygotowanie-do-sprzedazy': typeof PrzygotowanieDoSprzedazyRoute
   '/raport-vin': typeof RaportVinRoute
   '/uslugi': typeof UslugiRoute
+  '/wyszukanie-auta': typeof WyszukanieAutaRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRoutesById {
@@ -117,6 +125,7 @@ export interface FileRoutesById {
   '/przygotowanie-do-sprzedazy': typeof PrzygotowanieDoSprzedazyRoute
   '/raport-vin': typeof RaportVinRoute
   '/uslugi': typeof UslugiRoute
+  '/wyszukanie-auta': typeof WyszukanieAutaRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
 }
 export interface FileRouteTypes {
@@ -132,6 +141,7 @@ export interface FileRouteTypes {
     | '/przygotowanie-do-sprzedazy'
     | '/raport-vin'
     | '/uslugi'
+    | '/wyszukanie-auta'
     | '/lovable/email/transactional/preview'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -145,6 +155,7 @@ export interface FileRouteTypes {
     | '/przygotowanie-do-sprzedazy'
     | '/raport-vin'
     | '/uslugi'
+    | '/wyszukanie-auta'
     | '/lovable/email/transactional/preview'
   id:
     | '__root__'
@@ -158,6 +169,7 @@ export interface FileRouteTypes {
     | '/przygotowanie-do-sprzedazy'
     | '/raport-vin'
     | '/uslugi'
+    | '/wyszukanie-auta'
     | '/lovable/email/transactional/preview'
   fileRoutesById: FileRoutesById
 }
@@ -172,6 +184,7 @@ export interface RootRouteChildren {
   PrzygotowanieDoSprzedazyRoute: typeof PrzygotowanieDoSprzedazyRoute
   RaportVinRoute: typeof RaportVinRoute
   UslugiRoute: typeof UslugiRoute
+  WyszukanieAutaRoute: typeof WyszukanieAutaRoute
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
 }
 
@@ -247,6 +260,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UslugiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/wyszukanie-auta': {
+      id: '/wyszukanie-auta'
+      path: '/wyszukanie-auta'
+      fullPath: '/wyszukanie-auta'
+      preLoaderRoute: typeof WyszukanieAutaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/lovable/email/transactional/preview': {
       id: '/lovable/email/transactional/preview'
       path: '/lovable/email/transactional/preview'
@@ -268,6 +288,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrzygotowanieDoSprzedazyRoute: PrzygotowanieDoSprzedazyRoute,
   RaportVinRoute: RaportVinRoute,
   UslugiRoute: UslugiRoute,
+  WyszukanieAutaRoute: WyszukanieAutaRoute,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
 }
 export const routeTree = rootRouteImport

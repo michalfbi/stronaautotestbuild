@@ -6,7 +6,7 @@ const COLS = [
     title: "Usługi",
     links: [
       { to: "/pomoc-w-zakupie", label: "Pomoc w zakupie" },
-      { to: "/przygotowanie-do-sprzedazy", label: "Przygotowanie do sprzedaży" },
+      { to: "/wyszukanie-auta", label: "Wyszukanie auta" },
       { to: "/raport-vin", label: "Raport VIN" },
       { to: "/dla-firm", label: "Dla firm i flot" },
       { to: "/uslugi", label: "Wszystkie usługi" },
@@ -36,10 +36,10 @@ export function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground max-w-md">
-              Niezależni eksperci w weryfikacji, zakupie i sprzedaży pojazdów. Chronimy Twoje pieniądze na każdym etapie transakcji.
+              Niezależni eksperci w weryfikacji i zakupie pojazdów. Chronimy Twoje pieniądze na każdym etapie transakcji.
             </p>
             <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted-foreground">
-              <span className="inline-flex items-center gap-1.5"><Award className="h-3.5 w-3.5 text-primary" /> 1200+ zrealizowanych zleceń</span>
+              <span className="inline-flex items-center gap-1.5"><Award className="h-3.5 w-3.5 text-primary" /> 1000+ zrealizowanych zleceń</span>
               <span className="inline-flex items-center gap-1.5"><Clock className="h-3.5 w-3.5 text-primary" /> 7 dni w tygodniu</span>
             </div>
           </div>

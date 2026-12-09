@@ -21,7 +21,7 @@ content:
       {
         property: "og:description",
         content:
-          "Inspekcja mobilna od 300 zł, raport VIN od 99 zł, pakiety pomocy w zakupie od 799 zł.",
+          "Inspekcja mobilna od 300 zł, raport VIN od 99 zł, pakiety pomocy w zakupie od 500 zł, wyszukanie auta od 399 zł.",
       },
       { property: "og:url", content: "https://autotest-ap.com/cennik" },
     ],
@@ -74,16 +74,8 @@ const SINGLE_SERVICES: { group: string; items: { name: string; price: string; no
     group: "Zakup i negocjacje",
     items: [
       { name: "Wycena i negocjacje ceny", price: "od 199 zł" },
-      { name: "Wyszukanie egzemplarzy pod kryteria", price: "od 399 zł" },
+      { name: "Wyszukanie auta pod Twoje wymagania", price: "od 399 zł" },
       { name: "Reprezentacja przy transakcji", price: "od 250 zł" },
-    ],
-  },
-  {
-    group: "Sprzedaż auta",
-    items: [
-      { name: "Przygotowanie do sprzedaży", price: "od 300 zł" },
-      { name: "Sesja zdjęciowa i ogłoszenie", price: "od 250 zł" },
-      { name: "Obsługa kupujących i oględzin", price: "od 250 zł" },
     ],
   },
   {
@@ -115,7 +107,7 @@ const FAQ = [
   },
   {
     q: "Kiedy płacę za usługę?",
-    a: "Po wykonaniu inspekcji i przekazaniu raportu. W pakietach Standard i Premium pobieramy zaliczkę 30% na start, a resztę po zakończeniu procesu zakupu.",
+    a: "Po wykonaniu inspekcji i przekazaniu raportu. W pakiecie Standard pobieramy zaliczkę 30% na start, a resztę po zakończeniu procesu zakupu.",
   },
   {
     q: "Co jeśli auto okaże się w złym stanie?",
