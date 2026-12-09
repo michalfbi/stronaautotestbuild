@@ -33,7 +33,7 @@ const BENEFITS = [
 
 const FAQ = [
   { q: "Jak zacząć?", a: "Zadzwoń albo napisz, jakiego auta szukasz i jaki masz budżet. Na krótkiej, bezpłatnej rozmowie ustalimy wymagania i realne możliwości na rynku." },
-  { q: "Ile kosztuje wyszukanie auta?", a: "Samo wyszukanie zaczyna się od 399 zł. Inspekcję wybranych aut i negocjacje możesz dobrać osobno albo wziąć pakiet Standard, który obejmuje wyszukanie do 3 egzemplarzy. Dokładną kwotę podajemy przed rozpoczęciem." },
+  { q: "Ile kosztuje wyszukanie auta?", a: "Samo wyszukanie zaczyna się od 399 zł. Inspekcję wybranych aut i negocjacje możesz dobrać osobno albo wziąć pakiet Standard, który obejmuje wyszukanie do 3 egzemplarzy. Do inspekcji na miejscu doliczamy dojazd z Kielc, wyceniany indywidualnie. Pełną kwotę podajemy przed rozpoczęciem." },
   { q: "Ile to trwa?", a: "Zwykle od kilku dni do dwóch tygodni. Zależy to od tego, jak popularnego auta szukasz i jak szerokie masz wymagania. O każdej ciekawej ofercie informujemy Cię na bieżąco." },
   { q: "Czy to ja decyduję, które auto kupić?", a: "Tak. Pokazujemy Ci sprawdzone propozycje z naszą rekomendacją, a decyzja zawsze należy do Ciebie." },
   { q: "Czy szukacie w całej Polsce?", a: "Tak. Przeszukujemy ogłoszenia z całego kraju i dojeżdżamy do wybranych aut na inspekcję." },

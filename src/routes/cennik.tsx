@@ -15,7 +15,7 @@ export const Route = createFileRoute("/cennik")({
       {
         name: "description",
 content:
-          "Przejrzysty cennik Autotest: inspekcja mobilna od 300 zł, raport VIN od 99 zł, pakiety pomocy w zakupie Basic 500 zł, Standard 650 zł. Bez ukrytych kosztów.",
+          "Przejrzysty cennik Autotest: inspekcja mobilna od 300 zł, raport VIN od 99 zł, pakiety pomocy w zakupie od 500 zł. Dojazd z Kielc wyceniany indywidualnie, zawsze przed wyjazdem.",
       },
       { property: "og:title", content: "Cennik Autotest — przejrzyste stawki" },
       {
@@ -33,7 +33,7 @@ content:
 const PACKAGES = [
   {
     name: "Basic",
-    price: "500 zł",
+    price: "od 500 zł",
     desc: "Sprawdzenie jednego wybranego auta",
     cta: "Wybierz Basic",
     features: [
@@ -46,7 +46,7 @@ const PACKAGES = [
   },
   {
     name: "Standard",
-    price: "650 zł",
+    price: "od 650 zł",
     desc: "Pomoc w wyborze i negocjacjach",
     cta: "Wybierz Standard",
     featured: true,
@@ -64,7 +64,7 @@ const SINGLE_SERVICES: { group: string; items: { name: string; price: string; no
   {
     group: "Weryfikacja i inspekcja",
     items: [
-      { name: "Inspekcja mobilna pojazdu", price: "od 300 zł", note: "dojazd do 50 km w cenie" },
+      { name: "Inspekcja mobilna pojazdu", price: "od 300 zł", note: "+ dojazd z Kielc, wyceniany indywidualnie" },
       { name: "Raport VIN i analiza ogłoszenia", price: "od 99 zł" },
       { name: "Pomiar lakieru + protokół", price: "150 zł" },
       { name: "Diagnostyka komputerowa", price: "150 zł" },
@@ -102,8 +102,8 @@ const COMPARE: { label: string; basic: boolean | string; standard: boolean | str
 
 const FAQ = [
   {
-    q: "Czy w cenie jest dojazd do samochodu?",
-    a: "Tak, dojazd w promieniu 50 km od naszej lokalizacji jest wliczony w cenę inspekcji. Powyżej tego dystansu doliczamy 1,50 zł za każdy kolejny kilometr — zawsze podajemy dokładną kwotę przed wyjazdem.",
+    q: "Ile kosztuje dojazd do samochodu?",
+    a: "Wyruszamy z Kielc, więc koszt dojazdu zależy od tego, gdzie stoi auto. Wyceniamy go indywidualnie i zawsze podajemy pełną kwotę przed wyjazdem, zanim cokolwiek zamówisz.",
   },
   {
     q: "Kiedy płacę za usługę?",
@@ -136,7 +136,7 @@ function PricingPage() {
         <div className="absolute inset-0 bg-gradient-primary opacity-[0.07]" aria-hidden />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20 md:py-24 text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-surface/60 px-3 py-1 text-xs text-muted-foreground">
-            <Info className="h-3.5 w-3.5 text-primary" /> Bez ukrytych kosztów 
+            <Info className="h-3.5 w-3.5 text-primary" /> Pełna kwota przed wyjazdem
           </span>
           <h1 className="mt-5 font-display text-3xl md:text-5xl font-semibold tracking-tight">
             Cennik <span className="text-gradient-primary">Autotest</span>
@@ -151,7 +151,7 @@ function PricingPage() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
 <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight">Pakiety pomocy w zakupie</h2>
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-          Uwaga: do ceny pakietu doliczany jest koszt dojazdu na miejsce — dojazd do 50 km jest w cenie, a za każdy kolejny kilometr doliczamy 1,50 zł.
+          Do ceny pakietu doliczamy dojazd z Kielc, wyceniany indywidualnie według odległości. Pełną kwotę znasz zawsze przed wyjazdem.
         </p>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {PACKAGES.map((p) => (
