@@ -45,7 +45,15 @@ export const LOCAL_BUSINESS = {
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
       opens: "08:00",
       closes: "20:00",
     },
@@ -72,7 +80,13 @@ export function breadcrumbJsonLd(crumbs: Crumb[]) {
 }
 
 /** Opis usługi dla Google. */
-export function serviceJsonLd(opts: { name: string; serviceType: string; path: string; description: string; price?: number }) {
+export function serviceJsonLd(opts: {
+  name: string;
+  serviceType: string;
+  path: string;
+  description: string;
+  price?: number;
+}) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -91,7 +105,11 @@ export function serviceJsonLd(opts: { name: string; serviceType: string; path: s
           offers: {
             "@type": "Offer",
             priceCurrency: "PLN",
-            priceSpecification: { "@type": "PriceSpecification", minPrice: opts.price, priceCurrency: "PLN" },
+            priceSpecification: {
+              "@type": "PriceSpecification",
+              minPrice: opts.price,
+              priceCurrency: "PLN",
+            },
           },
         }
       : {}),
@@ -117,14 +135,23 @@ export function jsonLd(data: unknown) {
 }
 
 /** Komplet meta tagów strony: title, description, Open Graph i adres kanoniczny. */
-export function pageHead(opts: { title: string; description: string; path: string; ogTitle?: string; ogDescription?: string }) {
+export function pageHead(opts: {
+  title: string;
+  description: string;
+  path: string;
+  ogTitle?: string;
+  ogDescription?: string;
+}) {
   const url = `${SITE_URL}${opts.path}`;
   return {
     meta: [
       { title: opts.title },
       { name: "description", content: opts.description },
       { property: "og:title", content: opts.ogTitle ?? opts.title },
-      { property: "og:description", content: opts.ogDescription ?? opts.description },
+      {
+        property: "og:description",
+        content: opts.ogDescription ?? opts.description,
+      },
       { property: "og:url", content: url },
     ],
     links: [{ rel: "canonical", href: url }],
