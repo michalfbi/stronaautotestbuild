@@ -14,7 +14,7 @@ import { ConsentNote, Honeypot, getTimeOnSiteSeconds, useVisitStart } from "@/co
 export const Route = createFileRoute("/kontakt")({
   head: () => ({
     meta: [
-      { title: "Kontakt — Autotest | Umów konsultację" },
+      { title: "Kontakt — Autotest | Sprawdzenie auta Kielce, tel. 690 976 790" },
       { name: "description", content: "Skontaktuj się z ekspertami Autotest. Konsultacja bezpłatna, odpowiadamy w 24h. Telefon, email, formularz kontaktowy." },
       { property: "og:title", content: "Kontakt — Autotest" },
       { property: "og:description", content: "Umów bezpłatną konsultację z ekspertem Autotest." },

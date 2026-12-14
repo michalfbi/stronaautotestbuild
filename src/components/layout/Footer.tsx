@@ -5,6 +5,7 @@ const COLS = [
   {
     title: "Usługi",
     links: [
+      { to: "/sprawdzenie-auta-przed-zakupem", label: "Sprawdzenie auta przed zakupem" },
       { to: "/pomoc-w-zakupie", label: "Pomoc w zakupie" },
       { to: "/wyszukanie-auta", label: "Wyszukanie auta" },
       { to: "/raport-vin", label: "Raport VIN" },

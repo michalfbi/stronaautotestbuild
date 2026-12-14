@@ -18,6 +18,7 @@ import { Route as PolitykaPrywatnosciRouteImport } from './routes/polityka-prywa
 import { Route as PomocWZakupieRouteImport } from './routes/pomoc-w-zakupie'
 import { Route as PrzygotowanieDoSprzedazyRouteImport } from './routes/przygotowanie-do-sprzedazy'
 import { Route as RaportVinRouteImport } from './routes/raport-vin'
+import { Route as SprawdzenieAutaPrzedZakupemRouteImport } from './routes/sprawdzenie-auta-przed-zakupem'
 import { Route as UslugiRouteImport } from './routes/uslugi'
 import { Route as WyszukanieAutaRouteImport } from './routes/wyszukanie-auta'
 import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
@@ -68,6 +69,12 @@ const RaportVinRoute = RaportVinRouteImport.update({
   path: '/raport-vin',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SprawdzenieAutaPrzedZakupemRoute =
+  SprawdzenieAutaPrzedZakupemRouteImport.update({
+    id: '/sprawdzenie-auta-przed-zakupem',
+    path: '/sprawdzenie-auta-przed-zakupem',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const UslugiRoute = UslugiRouteImport.update({
   id: '/uslugi',
   path: '/uslugi',
@@ -95,6 +102,7 @@ export interface FileRoutesByFullPath {
   '/pomoc-w-zakupie': typeof PomocWZakupieRoute
   '/przygotowanie-do-sprzedazy': typeof PrzygotowanieDoSprzedazyRoute
   '/raport-vin': typeof RaportVinRoute
+  '/sprawdzenie-auta-przed-zakupem': typeof SprawdzenieAutaPrzedZakupemRoute
   '/uslugi': typeof UslugiRoute
   '/wyszukanie-auta': typeof WyszukanieAutaRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -109,6 +117,7 @@ export interface FileRoutesByTo {
   '/pomoc-w-zakupie': typeof PomocWZakupieRoute
   '/przygotowanie-do-sprzedazy': typeof PrzygotowanieDoSprzedazyRoute
   '/raport-vin': typeof RaportVinRoute
+  '/sprawdzenie-auta-przed-zakupem': typeof SprawdzenieAutaPrzedZakupemRoute
   '/uslugi': typeof UslugiRoute
   '/wyszukanie-auta': typeof WyszukanieAutaRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -124,6 +133,7 @@ export interface FileRoutesById {
   '/pomoc-w-zakupie': typeof PomocWZakupieRoute
   '/przygotowanie-do-sprzedazy': typeof PrzygotowanieDoSprzedazyRoute
   '/raport-vin': typeof RaportVinRoute
+  '/sprawdzenie-auta-przed-zakupem': typeof SprawdzenieAutaPrzedZakupemRoute
   '/uslugi': typeof UslugiRoute
   '/wyszukanie-auta': typeof WyszukanieAutaRoute
   '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
@@ -140,6 +150,7 @@ export interface FileRouteTypes {
     | '/pomoc-w-zakupie'
     | '/przygotowanie-do-sprzedazy'
     | '/raport-vin'
+    | '/sprawdzenie-auta-przed-zakupem'
     | '/uslugi'
     | '/wyszukanie-auta'
     | '/lovable/email/transactional/preview'
@@ -154,6 +165,7 @@ export interface FileRouteTypes {
     | '/pomoc-w-zakupie'
     | '/przygotowanie-do-sprzedazy'
     | '/raport-vin'
+    | '/sprawdzenie-auta-przed-zakupem'
     | '/uslugi'
     | '/wyszukanie-auta'
     | '/lovable/email/transactional/preview'
@@ -168,6 +180,7 @@ export interface FileRouteTypes {
     | '/pomoc-w-zakupie'
     | '/przygotowanie-do-sprzedazy'
     | '/raport-vin'
+    | '/sprawdzenie-auta-przed-zakupem'
     | '/uslugi'
     | '/wyszukanie-auta'
     | '/lovable/email/transactional/preview'
@@ -183,6 +196,7 @@ export interface RootRouteChildren {
   PomocWZakupieRoute: typeof PomocWZakupieRoute
   PrzygotowanieDoSprzedazyRoute: typeof PrzygotowanieDoSprzedazyRoute
   RaportVinRoute: typeof RaportVinRoute
+  SprawdzenieAutaPrzedZakupemRoute: typeof SprawdzenieAutaPrzedZakupemRoute
   UslugiRoute: typeof UslugiRoute
   WyszukanieAutaRoute: typeof WyszukanieAutaRoute
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
@@ -253,6 +267,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RaportVinRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sprawdzenie-auta-przed-zakupem': {
+      id: '/sprawdzenie-auta-przed-zakupem'
+      path: '/sprawdzenie-auta-przed-zakupem'
+      fullPath: '/sprawdzenie-auta-przed-zakupem'
+      preLoaderRoute: typeof SprawdzenieAutaPrzedZakupemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/uslugi': {
       id: '/uslugi'
       path: '/uslugi'
@@ -287,6 +308,7 @@ const rootRouteChildren: RootRouteChildren = {
   PomocWZakupieRoute: PomocWZakupieRoute,
   PrzygotowanieDoSprzedazyRoute: PrzygotowanieDoSprzedazyRoute,
   RaportVinRoute: RaportVinRoute,
+  SprawdzenieAutaPrzedZakupemRoute: SprawdzenieAutaPrzedZakupemRoute,
   UslugiRoute: UslugiRoute,
   WyszukanieAutaRoute: WyszukanieAutaRoute,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,

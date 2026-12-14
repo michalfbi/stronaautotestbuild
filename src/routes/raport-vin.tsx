@@ -14,8 +14,8 @@ import { Honeypot, getTimeOnSiteSeconds, useVisitStart } from "@/components/Lead
 export const Route = createFileRoute("/raport-vin")({
   head: () => ({
     meta: [
-      { title: "Raport VIN — Autotest | Pełna historia pojazdu przed zakupem" },
-      { name: "description", content: "Zamów raport VIN i analizę ogłoszenia. Szczegółowa historia serwisowa, szkody, przebieg. Zniżka 20% na inspekcję. Odpowiedź w 24h." },
+      { title: "Raport VIN i analiza ogłoszenia — historia auta przed zakupem | Autotest" },
+      { name: "description", content: "Sprawdzenie VIN i analiza ogłoszenia przez eksperta: historia pojazdu, szkody, przebieg i ocena oferty przed wyjazdem. Od 99 zł, zniżka 20% na inspekcję, odpowiedź w 24h." },
       { property: "og:title", content: "Raport VIN — Autotest" },
       { property: "og:description", content: "Pełna historia pojazdu przed zakupem. Uniknij ukrytych kosztów." },
       { property: "og:url", content: "https://autotest-ap.com/raport-vin" },
