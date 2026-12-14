@@ -6,8 +6,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 export const Route = createFileRoute("/pomoc-w-zakupie")({
   head: () => ({
     meta: [
-      { title: "Pomoc w zakupie auta — Autotest | Ekspert prowadzi Cię za rękę" },
-      { name: "description", content: "Kompleksowa pomoc w zakupie samochodu: wyszukanie, weryfikacja, negocjacje ceny, transport i rejestracja. Pakiety od 500 zł. Cała Polska." },
+      { title: "Pomoc w zakupie auta — Kielce i cała Polska | Autotest" },
+      { name: "description", content: "Pomoc w zakupie samochodu używanego z ekspertem: wyszukanie, sprawdzenie auta, negocjacje ceny i bezpieczna umowa. Kielce, świętokrzyskie i cała Polska. Pakiety od 500 zł." },
       { property: "og:title", content: "Pomoc w zakupie auta — Autotest" },
       { property: "og:description", content: "Ekspert prowadzi Cię przez cały proces zakupu — od wyszukania do rejestracji." },
       { property: "og:url", content: "https://autotest-ap.com/pomoc-w-zakupie" },

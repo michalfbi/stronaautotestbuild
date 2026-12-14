@@ -11,7 +11,7 @@ import {
 export const Route = createFileRoute("/cennik")({
   head: () => ({
     meta: [
-      { title: "Cennik — Autotest | Inspekcja auta od 300 zł" },
+      { title: "Ile kosztuje sprawdzenie auta przed zakupem? Cennik | Autotest" },
       {
         name: "description",
 content:

@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 const NAV_LINKS: { to: string; label: string; exact?: boolean }[] = [
   { to: "/", label: "Start", exact: true },
   { to: "/uslugi", label: "Usługi" },
+  { to: "/sprawdzenie-auta-przed-zakupem", label: "Sprawdzenie auta" },
   { to: "/cennik", label: "Cennik" },
   { to: "/pomoc-w-zakupie", label: "Pomoc w zakupie" },
   { to: "/wyszukanie-auta", label: "Wyszukanie auta" },

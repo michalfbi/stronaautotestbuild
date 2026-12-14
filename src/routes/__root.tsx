@@ -17,6 +17,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Toaster } from "@/components/ui/sonner";
 import { CallNowPopup } from "@/components/CallNowPopup";
+import { LOCAL_BUSINESS, SITE_URL } from "@/lib/seo";
 
 function NotFoundComponent() {
   return (
@@ -71,34 +72,6 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
     </div>
   );
 }
-
-const SITE_URL = "https://autotest-ap.com";
-
-/** Dane firmy dla Google (wizytówka w wynikach wyszukiwania). */
-const LOCAL_BUSINESS = {
-  "@context": "https://schema.org",
-  "@type": "AutomotiveBusiness",
-  name: "Autotest",
-  url: SITE_URL,
-  image: `${SITE_URL}/og-image.jpg`,
-  telephone: "+48690976790",
-  email: "dual1518@gmail.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Kozów 26A",
-    addressCountry: "PL",
-  },
-  areaServed: { "@type": "Country", name: "Polska" },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      opens: "08:00",
-      closes: "20:00",
-    },
-  ],
-  priceRange: "od 99 zł",
-};
 
 const MOTION_READY_SCRIPT =
   "requestAnimationFrame(function(){document.documentElement.classList.add('at-motion')})";

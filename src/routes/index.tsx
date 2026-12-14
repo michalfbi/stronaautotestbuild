@@ -18,8 +18,8 @@ import heroCar from "@/assets/hero-car.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Autotest — Niezależna weryfikacja i pomoc w zakupie auta" },
-      { name: "description", content: "Ekspercka inspekcja pojazdów, raport VIN, negocjacje ceny i kompleksowa pomoc w zakupie samochodu. Chronimy Twoje pieniądze na każdym etapie transakcji." },
+      { title: "Sprawdzenie auta przed zakupem i pomoc w zakupie — Kielce | Autotest" },
+      { name: "description", content: "Sprawdzenie auta przed zakupem, pomoc w zakupie samochodu i wyszukanie auta na zlecenie. Mobilny ekspert z Kielc: świętokrzyskie i cała Polska. Raport VIN od 99 zł." },
       { property: "og:title", content: "Autotest — Niezależna weryfikacja i pomoc w zakupie auta" },
       { property: "og:description", content: "Ekspercka inspekcja pojazdów, raport VIN, negocjacje ceny i pomoc w zakupie samochodu w całej Polsce." },
       { property: "og:url", content: "https://autotest-ap.com/" },
@@ -73,7 +73,7 @@ function Home() {
       <section className="hero relative overflow-hidden">
         <div className="relative mx-auto max-w-[85rem] px-5 sm:px-8 lg:px-10 pt-8 sm:pt-12 lg:pt-14 pb-12 sm:pb-16 lg:pb-20">
           <span className="pill enter" style={delay(0)}>
-            <Zap className="h-3.5 w-3.5" /> Niezależni eksperci w całej Polsce
+            <Zap className="h-3.5 w-3.5" /> Sprawdzenie auta przed zakupem · Kielce i cała Polska
           </span>
           <h1 className="hero-title mt-5 sm:mt-6">
             <span className="hero-mask"><span className="enter-rise" style={delay(60)}>Pomoc w zakupie pojazdów.</span></span><br />
@@ -260,7 +260,7 @@ function Home() {
                 Nasi klienci negocjują średnio 12% zniżki dzięki naszym raportom.
               </p>
               <Button asChild className="mt-8 h-13 px-7 text-base bg-gradient-primary text-primary-foreground shadow-glow">
-                <Link to="/uslugi">Zobacz wszystkie usługi <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                <Link to="/sprawdzenie-auta-przed-zakupem">Sprawdzenie auta przed zakupem <ArrowRight className="ml-2 h-4 w-4" /></Link>
               </Button>
             </div>
             <div className="lg:col-span-7" data-reveal style={revealDelay(100)}>

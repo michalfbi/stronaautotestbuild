@@ -6,8 +6,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 export const Route = createFileRoute("/wyszukanie-auta")({
   head: () => ({
     meta: [
-      { title: "Wyszukanie auta dla klienta — Autotest | Znajdziemy auto za Ciebie" },
-      { name: "description", content: "Znajdziemy używane auto za Ciebie: podajesz budżet i wymagania, my przeszukujemy rynek, sprawdzamy wybrane egzemplarze i negocjujemy cenę. Cała Polska, od 399 zł." },
+      { title: "Wyszukanie auta na zlecenie — znajdziemy samochód za Ciebie | Autotest" },
+      { name: "description", content: "Szukanie samochodu na zlecenie: podajesz budżet i wymagania, my przeszukujemy rynek, sprawdzamy wybrane auta i negocjujemy cenę. Z Kielc w całą Polskę, od 399 zł." },
       { property: "og:title", content: "Znajdziemy auto za Ciebie — Autotest" },
       { property: "og:description", content: "Podajesz budżet i wymagania, my szukamy, sprawdzamy i negocjujemy cenę." },
       { property: "og:url", content: "https://autotest-ap.com/wyszukanie-auta" },

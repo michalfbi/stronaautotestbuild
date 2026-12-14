@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/uslugi")({
   head: () => ({
     meta: [
-      { title: "Usługi — Autotest | Pomoc w zakupie auta" },
-      { name: "description", content: "Pełen katalog usług Autotest: wyszukanie auta, inspekcja mobilna, negocjacje ceny, raport VIN i kompleksowa pomoc w zakupie auta. Cała Polska." },
+      { title: "Usługi: sprawdzenie, wyszukanie i pomoc w zakupie auta | Autotest" },
+      { name: "description", content: "Usługi Autotest: sprawdzenie auta przed zakupem, wyszukanie auta na zlecenie, negocjacje ceny, raport VIN i pomoc w zakupie samochodu. Kielce, świętokrzyskie i cała Polska." },
       { property: "og:title", content: "Usługi Autotest — pełen katalog" },
       { property: "og:description", content: "Katalog usług: wyszukanie auta, inspekcja mobilna, raport VIN i pomoc w zakupie." },
       { property: "og:url", content: "https://autotest-ap.com/uslugi" },
@@ -33,7 +33,7 @@ const CATEGORIES: Category[] = [
     services: [
       { icon: Car, t: "Kompleksowa pomoc w zakupie", d: "Od wyszukania idealnego egzemplarza, przez rygorystyczną weryfikację, po finalizację transakcji.", price: "od 500 zł", link: "/pomoc-w-zakupie", featured: true },
       { icon: Search, t: "Wyszukanie auta dla klienta", d: "Podajesz budżet i wymagania, a my przeszukujemy rynek, odrzucamy ryzykowne oferty i sprawdzamy wybrane auta.", price: "od 399 zł", link: "/wyszukanie-auta", featured: true },
-      { icon: Shield, t: "Inspekcja mobilna pojazdu", d: "Sprawdzenie auta w dowolnym miejscu w Polsce. Diagnostyka komputerowa, pomiar lakieru, test drogowy.", price: "od 300 zł" },
+      { icon: Shield, t: "Sprawdzenie auta przed zakupem", d: "Mobilna inspekcja w miejscu, gdzie stoi auto: Kielce, świętokrzyskie i cała Polska. Diagnostyka komputerowa, pomiar lakieru, jazda próbna.", price: "od 300 zł", link: "/sprawdzenie-auta-przed-zakupem", featured: true },
       { icon: DollarSign, t: "Wycena i twarde negocjacje", d: "Znalazłeś auto? Ocenimy jego realną wartość i profesjonalnie zbijemy cenę.", price: "od 199 zł" },
       { icon: FileCheck, t: "Raport VIN i analiza ogłoszenia", d: "Kompletna historia pojazdu, szkody, przebieg. Weryfikacja rzetelności oferty przed dojazdem.", price: "od 99 zł", link: "/raport-vin" },
       { icon: Car, t: "Reprezentacja przy transakcji", d: "Jedziemy z Tobą po auto, sprawdzamy umowę i dokumenty, pilnujemy bezpiecznej finalizacji.", price: "od 250 zł" },
